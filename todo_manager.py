@@ -5,6 +5,7 @@ from datetime import datetime
 FILE_NAME = "tasks.json"
 def load_tasks():
     if not os.path.exists(FILE_NAME):
+        print("Warning: Tasks file not found. Starting with an empty list.")
         return []
     try:
         with open(FILE_NAME, "r") as file:
